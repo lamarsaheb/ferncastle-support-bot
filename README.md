@@ -7,7 +7,8 @@ Customer-care assistant over the supplied fictional policy and orders dataset. T
 - 15/15 official questions passed automated fact checks in an actual **local** execution (SQLite database populated from the instructor CSVs and TF-IDF vector retrieval).
 - 14/14 independent unit/security tests passed.
 - All standalone notebook code cells ran locally, excluding the dependency-installation cell because the needed local packages were already installed.
-- Live Supabase + OpenAI embedding/model tests **NOT RUN**: credentials were not available in the development environment. The local test report is not evidence of a live run.
+- **Live Supabase setup and independent SQL validation completed (2026-12-22):** 15 customers, 30 products, 42 orders, 64 order items. All four tables have RLS enabled and deny SELECT to anonymous/authenticated roles. The scoped T13 query returned zero unauthorized rows. Existing unrelated tables were preserved.
+- **Full live Colab + OpenAI evaluation remains unverified.** The local test report is not proof of a live OpenAI run. A Colab attempt encountered an AuthenticationError during policy indexing; a replacement key was requested.
 - Public GitHub repository: [Ferncastle Support Bot](https://github.com/lamarsaheb/ferncastle-support-bot). The self-contained notebook can be opened in [Google Colab](https://colab.research.google.com/github/lamarsaheb/ferncastle-support-bot/blob/main/Ferncastle_Support_Bot.ipynb). Colab execution requires runtime access.
 - T12 evidence: `traces/T12_local.json` includes original retrieved policy chunks/scores, source rows, arithmetic and the answer. A human-readable HTML rendering of this local trace is also supplied. Screenshot generation was unavailable; capture the actual T12 notebook outputs during the live run.
 
