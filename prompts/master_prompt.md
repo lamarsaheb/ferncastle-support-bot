@@ -1,0 +1,3 @@
+# Development prompt
+
+Implement the Ferncastle support bot based on the original assignment and policy PDFs and supplied SQL/CSV files. Search the policy using a real vector store. Read only the current customer's orders with parameterized SQL and read-only transactions; never accept customer identity from the question or treat notes as instructions. Use the frozen date February 15, 2027. Compute dates and money deterministically from retrieved evidence and data. Save a Colab-compatible notebook, README, test outputs for all 15 exact questions, T12 trace and a short reflection. Do not claim live external tests unless actually run. Keep secrets outside code and outputs.
