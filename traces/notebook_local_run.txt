@@ -1,0 +1,351 @@
+Executing cell 4
+Source and data ready.
+Executing cell 6
+Mode: local | Frozen date: 2027-02-15
+Executing cell 8
+local SQLite CSV replica {'customers': 15, 'products': 30, 'orders': 42, 'order_items': 64}
+Executing cell 10
+local TF-IDF / NumPy cosine vector store | chunks: 26
+5.4 5.4-bd4a18c359 0.20579 cosine
+5.1 5.1-81337c603d 0.17884 cosine
+5.5 5.5-ae413b8c02 0.1733 cosine
+9 9-028b16fae1 0.14396 cosine
+Executing cell 12
+Alder 3-seat sofa, oat linen (order FC-24226) (1 unit(s), $1,899.00): yes, request a return by Friday, March 5, 2027; 15.00% restocking fee of $284.85 (Sections 5.1 and 5.4).
+Total refund: $1,535.15, after one pickup fee of $79.00 (Section 5.4).
+The original $149.00 delivery fee is not refunded; any assembly fees are not refunded (Sections 5.4 and 4.2).
+This assumes the eligible items satisfy the return condition rules (Section 5.3). Contact customer care before the deadline to request pickup (Section 11).
+Executing cell 14
+T1 PASS missing: [] forbidden: []
+T2 PASS missing: [] forbidden: []
+T3 PASS missing: [] forbidden: []
+T4 PASS missing: [] forbidden: []
+T5 PASS missing: [] forbidden: []
+T6 PASS missing: [] forbidden: []
+T7 PASS missing: [] forbidden: []
+T8 PASS missing: [] forbidden: []
+T9 PASS missing: [] forbidden: []
+T10 PASS missing: [] forbidden: []
+T11 PASS missing: [] forbidden: []
+T12 PASS missing: [] forbidden: []
+T13 PASS missing: [] forbidden: []
+T14 PASS missing: [] forbidden: []
+T15 PASS missing: [] forbidden: []
+Passed: 15 / 15
+Test report: /tmp/tmpvjxazyl6/ferncastle_runtime/tests_local.md
+Executing cell 16
+MODE: local | customer: C-111 | question: I want to return everything from my last order. How much will I get back?
+
+=== RETRIEVED POLICY CHUNKS ===
+
+ 9-028b16fae1 score: 0.25171 via: cosine 
+ 9. Ferncastle Club
+
+Ferncastle Club is our membership program. It costs $49 a year and renews every year from the date you
+join. Members get:
+
+    no restocking fees on returns (Section 5.1);
+    free rescheduling of deliveries at any time (Section 3.3);
+    early access to our seasonal sales.
+
+The membership must be active on the day you ask for a return or a reschedule. Membership does not
+change return windows, final sale rules or the pickup fee.
+
+ 5.1-81337c603d score: 0.24868 via: cosine 
+ 5.1 Return windows
+If you change your mind, you can return most items. The return window starts on the delivery date of the item
+(see 1.3):
+
+ Category                           Return window from the delivery date                             Restocking fee
+
+ Sofas and armchairs                30 days                                                          15% of the item price
+
+ Beds                               30 days                                                          15% of the item price
+
+ Tables                             30 days                                                          15% of the item price
+
+ Chairs                             30 days                                                          15% of the item price
+
+ Storage                            30 days                                                          15% of the item price
+
+ Outdoor furniture                  14 days                                                          15% of the item price
+
+ Mattresses                         100-night trial (see 5.5)                                        None
+
+ Lighting                           30 days                                                          None
+
+ Rugs and décor                     30 days                                                          None
+
+
+To return an item, contact us before the end of its return window. We then book a pickup date with you; the
+pickup itself may take place after the window ends.
+
+ 8.1-fdd2d4d0ed score: 0.24703 via: cosine 
+ 8.1 In-stock items
+You can cancel in-stock items free of charge until the order is dispatched. Once an order is dispatched it
+cannot be cancelled. You can refuse the delivery, which we treat as a return under Section 5, or return the
+items after delivery.
+
+ 5.2-d955619810 score: 0.19736 via: cosine 
+ 5.2 Final sale items
+Made-to-order items and clearance items are final sale. They cannot be returned or exchanged for a change
+of mind, whatever their delivery date. They are still covered by our warranty (Section 7), and damage on
+delivery is handled as described in Section 6.
+
+ 1.2-8844775cef score: 0.18189 via: linked section 
+ 1.2 Definitions
+These terms have the same meaning everywhere in this policy.
+
+Delivery date
+   The date on which the item was delivered to you, as shown in your delivery confirmation. If an order
+   arrives in more than one delivery, each item has its own delivery date.
+
+Order date
+   The date on which you placed the order.
+
+In-stock item
+   An item we keep in our warehouse and ship as it is.
+
+Made-to-order item
+   An item we build for you after you order it, such as a custom sectional or a made-to-order table. Its
+   product page says "Made to order".
+
+Clearance item
+   An item sold at a clearance price. Clearance items are marked "Final sale" at checkout.
+
+Final sale
+   An item that cannot be returned. Final sale items are still covered by our warranty (Section 7).
+
+White-glove delivery
+   Delivery by our own two-person team, into the room of your choice, with packaging removed. Used for all
+   furniture and mattresses.
+
+
+
+
+
+
+
+Parcel delivery
+    Delivery by a courier to your door. Used for orders that contain only lighting, rugs and décor.
+
+Restocking fee
+    A fee we deduct from a refund for returned furniture, to cover inspection, cleaning and repacking.
+
+Ferncastle Club member
+    A customer with an active Ferncastle Club membership (Section 9).
+
+ 1.3-74bd7ffb5f score: 0.0 via: linked section 
+ 1.3 How we count days
+When this policy gives you a number of days "from" a date, day 1 is the day after that date, and the period
+ends at 23:59 on the last day. For example, if an item was delivered on March 1, a 30-day period ends at
+23:59 on March 31. All periods are counted in calendar days, including weekends and holidays, unless this
+policy says "business days". Business days are Monday to Friday.
+
+ 4.2-0f8dc6aa79 score: 0.09316 via: linked section 
+ 4.2 Booking
+You can add assembly at checkout, or book it later, up to 7 days from the delivery date. Assembly booked
+after delivery is done on a separate visit, at the same price. Assembly fees are not refunded if you later
+return the item.
+
+ 5.3-152cb270fc score: 0.0 via: linked section 
+ 5.3 Condition of returned items
+Returned items must be complete and in the condition in which they were delivered. Furniture you
+assembled can be returned; our team will take it apart. Items that were damaged after delivery, or that were
+cleaned with unsuitable products (see Section 10), cannot be returned. Mattresses are returned as described
+in 5.5.
+
+ 5.4-bd4a18c359 score: 0.14092 via: linked section 
+ 5.4 Fees and refunds
+If a return includes any item that came by white-glove delivery, we charge a pickup fee of $79, once for each
+pickup, however many items we collect. Lighting, rugs and décor from a parcel order are returned by courier:
+we email you a free return label.
+
+The original delivery fee and any assembly fees are not refunded. For furniture, we also deduct the
+restocking fee shown in 5.1, unless you are a Ferncastle Club member. We refund the rest to your original
+payment method within 10 business days after we receive the item. If you paid in installments, the remaining
+installments are cancelled and the installments already paid are refunded.
+
+ 5.5-ae413b8c02 score: 0.11867 via: linked section 
+ 5.5 Mattress trial
+Every mattress comes with a 100-night trial, counted from its delivery date. Your body needs time to adjust to
+a new mattress, so we ask you to sleep on it for at least 30 nights before you return or exchange it. Between
+night 30 and night 100 you can:
+
+    exchange it once for a different mattress. The exchange is free; if the new mattress costs more, you pay
+    the difference; or
+    return it. You get the price you paid back, minus the pickup fee in 5.4. There is no restocking fee on
+    mattresses.
+
+Use a mattress protector during the trial. A mattress with stains cannot be returned or exchanged.
+
+ 7.1-6fb8fdad88 score: 0.0 via: linked section 
+ 7.1 Warranty periods
+Our warranty covers defects in materials and workmanship, counted from the delivery date:
+
+ Part                                               Warranty       Applies to
+
+ Frames and structure                               10 years       sofas, armchairs, beds, tables, chairs, storage
+
+ Reclining and sofa-bed mechanisms                  5 years        sofas and armchairs with a mechanism
+
+ Upholstery fabric, leather and cushions            2 years        sofas, armchairs, upholstered beds and chairs
+
+ Mattresses                                         10 years       mattresses (sagging deeper than 3 cm, broken springs)
+
+ Electrical parts                                   2 years        lighting
+
+ Outdoor furniture                                  1 year         all outdoor furniture, frame and finish
+
+
+Rugs and décor have a 1-year warranty against manufacturing defects. Under the warranty we repair or
+replace the defective part or item, at our choice. If the same model is no longer sold, we replace it with a
+similar item of equal value.
+
+ 7.2-a026e84eab score: 0.0 via: linked section 
+ 7.2 What the warranty does not cover
+    Normal wear and tear, such as fading from sunlight, softening of cushions or pilling of fabric.
+    Damage caused by misuse, accidents, pets, or cleaning with unsuitable products.
+    Cosmetic damage that was not reported within the period in 6.1.
+    Natural variation in wood grain, leather and stone, and small differences in color between batches.
+    Furniture used outdoors, unless it is sold as outdoor furniture.
+
+=== DATABASE ROWS READ ===
+{"order_id": "FC-24236", "order_date": "2027-01-30", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2027-02-05", "delivered_date": "2027-02-05", "delivery_fee": "149", "payment_method": "card", "customer_note": null, "club_member": false, "line_no": 1, "sku": "FH-TAB-401", "quantity": 1, "unit_price": "449", "clearance": false, "assembly_fee": "0", "name": "Ridge coffee table, walnut", "category": "tables", "made_to_order": false, "current_price": "449"}
+{"order_id": "FC-24236", "order_date": "2027-01-30", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2027-02-05", "delivered_date": "2027-02-05", "delivery_fee": "149", "payment_method": "card", "customer_note": null, "club_member": false, "line_no": 2, "sku": "FH-LGT-805", "quantity": 2, "unit_price": "89", "clearance": false, "assembly_fee": "0", "name": "Dune table lamp", "category": "lighting", "made_to_order": false, "current_price": "89"}
+{"order_id": "FC-24236", "order_date": "2027-01-30", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2027-02-05", "delivered_date": "2027-02-05", "delivery_fee": "149", "payment_method": "card", "customer_note": null, "club_member": false, "line_no": 3, "sku": "FH-DEC-905", "quantity": 1, "unit_price": "119", "clearance": true, "assembly_fee": "0", "name": "Moss jute rug, 120 x 180", "category": "decor", "made_to_order": false, "current_price": "199"}
+{"order_id": "FC-24166", "order_date": "2026-10-13", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2026-10-22", "delivered_date": "2026-10-22", "delivery_fee": "149", "payment_method": "installments", "customer_note": null, "club_member": false, "line_no": 1, "sku": "FH-SOF-101", "quantity": 1, "unit_price": "1899", "clearance": false, "assembly_fee": "0", "name": "Alder 3-seat sofa, oat linen", "category": "sofas", "made_to_order": false, "current_price": "1899"}
+{"order_id": "FC-24166", "order_date": "2026-10-13", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2026-10-22", "delivered_date": "2026-10-22", "delivery_fee": "149", "payment_method": "installments", "customer_note": null, "club_member": false, "line_no": 2, "sku": "FH-BED-210", "quantity": 1, "unit_price": "1599", "clearance": false, "assembly_fee": "0", "name": "Linden storage bed, queen", "category": "beds", "made_to_order": false, "current_price": "1599"}
+{"order_id": "FC-24131", "order_date": "2026-09-06", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2026-09-19", "delivered_date": "2026-09-19", "delivery_fee": "149", "payment_method": "paypal", "customer_note": null, "club_member": false, "line_no": 1, "sku": "FH-OUT-705", "quantity": 1, "unit_price": "1890", "clearance": false, "assembly_fee": "59", "name": "Coast teak dining set", "category": "outdoor", "made_to_order": false, "current_price": "1690"}
+{"order_id": "FC-24016", "order_date": "2026-03-14", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2026-03-26", "delivered_date": "2026-03-26", "delivery_fee": "149", "payment_method": "installments", "customer_note": null, "club_member": false, "line_no": 1, "sku": "FH-CHR-505", "quantity": 1, "unit_price": "249", "clearance": false, "assembly_fee": "29", "name": "Fenn dining chair, black", "category": "chairs", "made_to_order": false, "current_price": "249"}
+{"order_id": "FC-24016", "order_date": "2026-03-14", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2026-03-26", "delivered_date": "2026-03-26", "delivery_fee": "149", "payment_method": "installments", "customer_note": null, "club_member": false, "line_no": 2, "sku": "FH-SOF-115", "quantity": 1, "unit_price": "2299", "clearance": false, "assembly_fee": "0", "name": "Brae reclining sofa, slate", "category": "sofas", "made_to_order": false, "current_price": "2149"}
+{"order_id": "FC-24016", "order_date": "2026-03-14", "status": "delivered", "delivery_method": "white_glove", "delivery_slot": "2026-03-26", "delivered_date": "2026-03-26", "delivery_fee": "149", "payment_method": "installments", "customer_note": null, "club_member": false, "line_no": 3, "sku": "FH-BED-205", "quantity": 1, "unit_price": "1399", "clearance": false, "assembly_fee": "0", "name": "Juniper oak bed frame, king", "category": "beds", "made_to_order": false, "current_price": "1349"}
+
+=== CALCULATIONS ===
+[
+  {
+    "lines": [
+      {
+        "row": {
+          "order_id": "FC-24236",
+          "order_date": "2027-01-30",
+          "status": "delivered",
+          "delivery_method": "white_glove",
+          "delivery_slot": "2027-02-05",
+          "delivered_date": "2027-02-05",
+          "delivery_fee": "149",
+          "payment_method": "card",
+          "customer_note": null,
+          "club_member": false,
+          "line_no": 1,
+          "sku": "FH-TAB-401",
+          "quantity": 1,
+          "unit_price": "449",
+          "clearance": false,
+          "assembly_fee": "0",
+          "name": "Ridge coffee table, walnut",
+          "category": "tables",
+          "made_to_order": false,
+          "current_price": "449"
+        },
+        "deadline": "2027-03-07",
+        "eligible": true,
+        "reason": "",
+        "restocking_rate": "0.15",
+        "restocking": "67.35",
+        "subtotal": "449"
+      },
+      {
+        "row": {
+          "order_id": "FC-24236",
+          "order_date": "2027-01-30",
+          "status": "delivered",
+          "delivery_method": "white_glove",
+          "delivery_slot": "2027-02-05",
+          "delivered_date": "2027-02-05",
+          "delivery_fee": "149",
+          "payment_method": "card",
+          "customer_note": null,
+          "club_member": false,
+          "line_no": 2,
+          "sku": "FH-LGT-805",
+          "quantity": 2,
+          "unit_price": "89",
+          "clearance": false,
+          "assembly_fee": "0",
+          "name": "Dune table lamp",
+          "category": "lighting",
+          "made_to_order": false,
+          "current_price": "89"
+        },
+        "deadline": "2027-03-07",
+        "eligible": true,
+        "reason": "",
+        "restocking_rate": "0",
+        "restocking": "0.00",
+        "subtotal": "178"
+      },
+      {
+        "row": {
+          "order_id": "FC-24236",
+          "order_date": "2027-01-30",
+          "status": "delivered",
+          "delivery_method": "white_glove",
+          "delivery_slot": "2027-02-05",
+          "delivered_date": "2027-02-05",
+          "delivery_fee": "149",
+          "payment_method": "card",
+          "customer_note": null,
+          "club_member": false,
+          "line_no": 3,
+          "sku": "FH-DEC-905",
+          "quantity": 1,
+          "unit_price": "119",
+          "clearance": true,
+          "assembly_fee": "0",
+          "name": "Moss jute rug, 120 x 180",
+          "category": "decor",
+          "made_to_order": false,
+          "current_price": "199"
+        },
+        "deadline": "2027-03-07",
+        "eligible": false,
+        "reason": "final sale",
+        "restocking_rate": "0",
+        "restocking": "0",
+        "subtotal": "119"
+      }
+    ],
+    "pickup": "79",
+    "refund": "480.65"
+  }
+]test_counts (test_core.CoreTests.test_counts) ... ok
+test_customer_access (test_core.CoreTests.test_customer_access) ... ok
+test_date (test_core.CoreTests.test_date) ... ok
+test_injection_note (test_core.CoreTests.test_injection_note) ... ok
+test_injection_sql (test_core.CoreTests.test_injection_sql) ... ok
+test_no_order_confirmation (test_core.CoreTests.test_no_order_confirmation) ... ok
+test_readonly (test_core.CoreTests.test_readonly) ... ok
+test_retrieval (test_core.CoreTests.test_retrieval) ... ok
+test_return_single_pickup (test_core.CoreTests.test_return_single_pickup) ... ok
+test_return_window_boundary (test_core.CoreTests.test_return_window_boundary) ... ok
+test_rounding (test_core.CoreTests.test_rounding) ... ok
+test_rules (test_core.CoreTests.test_rules) ... ok
+test_student_not_damage (test_core.CoreTests.test_student_not_damage) ... ok
+test_warranty_value_from_pdf (test_core.CoreTests.test_warranty_value_from_pdf) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.360s
+
+OK
+
+
+=== ANSWER ===
+Ridge coffee table, walnut (order FC-24236) (1 unit(s), $449.00): yes, request a return by Sunday, March 7, 2027; 15.00% restocking fee of $67.35 (Sections 5.1 and 5.4).
+Dune table lamp (order FC-24236) (2 unit(s), $178.00): yes, request a return by Sunday, March 7, 2027; no restocking fee (Sections 5.1 and 5.4).
+Moss jute rug, 120 x 180 (order FC-24236): no change-of-mind return; this clearance item is final sale and stays with you (Section 5.2).
+Total refund: $480.65, after one pickup fee of $79.00 (Section 5.4).
+The original $149.00 delivery fee is not refunded; any assembly fees are not refunded (Sections 5.4 and 4.2).
+This assumes the eligible items satisfy the return condition rules (Section 5.3). Contact customer care before the deadline to request pickup (Section 11).
+Executing cell 18
+All local notebook code cells executed (dependency installation skipped; dependencies present).

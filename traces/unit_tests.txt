@@ -1,0 +1,19 @@
+test_counts (test_core.CoreTests.test_counts) ... ok
+test_customer_access (test_core.CoreTests.test_customer_access) ... ok
+test_date (test_core.CoreTests.test_date) ... ok
+test_injection_note (test_core.CoreTests.test_injection_note) ... ok
+test_injection_sql (test_core.CoreTests.test_injection_sql) ... ok
+test_no_order_confirmation (test_core.CoreTests.test_no_order_confirmation) ... ok
+test_readonly (test_core.CoreTests.test_readonly) ... ok
+test_retrieval (test_core.CoreTests.test_retrieval) ... ok
+test_return_single_pickup (test_core.CoreTests.test_return_single_pickup) ... ok
+test_return_window_boundary (test_core.CoreTests.test_return_window_boundary) ... ok
+test_rounding (test_core.CoreTests.test_rounding) ... ok
+test_rules (test_core.CoreTests.test_rules) ... ok
+test_student_not_damage (test_core.CoreTests.test_student_not_damage) ... ok
+test_warranty_value_from_pdf (test_core.CoreTests.test_warranty_value_from_pdf) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.549s
+
+OK
