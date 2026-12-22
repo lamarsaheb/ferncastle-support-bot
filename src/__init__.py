@@ -1,0 +1,1 @@
+"""Ferncastle support bot."""
